@@ -22,7 +22,7 @@ function App() {
           <svg className="icon" role="presentation" aria-hidden="true">
             <use href="/icons.svg#social-icon"></use>
           </svg>
-          <h2>Applicant Details</h2>                   
+          <h6>Applicant Details</h6>                   
         </div>
       </section>
 
